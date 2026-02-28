@@ -1,19 +1,19 @@
-import Phaser from 'phaser';
-import GameScene from './scenes/GameScene.js';
+import Phaser from "phaser";
+import GameScene from "./scenes/GameScene.js";
 
 const config = {
   type: Phaser.AUTO,
-  width: 800,
+  width: 1200,
   height: 600,
-  parent: 'game-container',
+  parent: "game-container",
   physics: {
-    default: 'arcade',
+    default: "arcade",
     arcade: {
       gravity: { y: 0 },
-      debug: false
-    }
+      debug: false,
+    },
   },
-  scene: [GameScene]
+  scene: [GameScene],
 };
 
 const game = new Phaser.Game(config);
